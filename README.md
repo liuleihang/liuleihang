@@ -16,7 +16,7 @@
 
 | 项目                                                         | 简介                                                                             |
 | ------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| [juejin-skills](https://github.com/liuleihang/juejin-skills) | 掘金社区 Agent 技能包：本地 Markdown 一键发布、图片自动上传图床，Node ≥18 零依赖 |
+| [juejin-skills](https://github.com/liuleihang/juejin-skills) | 掘金社区 Agent 技能包：本地 Markdown 一键发布、图片自动上传图床；查看掘金热榜； |
 
 ## 技术栈
 
