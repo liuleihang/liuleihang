@@ -16,9 +16,7 @@
 
 | 项目                                                         | 简介                                                                             |
 | ------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| [skills](https://github.com/liuleihang/skills)               | Agent Skills 合集仓库（monorepo）：所有技能统一收纳，`npx skills add liuleihang/skills --skill <name>` 一键安装 |
-| [humanize](https://github.com/liuleihang/skills/tree/main/skills/humanize) | 中文文档去 AI 味 Skill：四级特征清单、8 条豁免、对抗自审，只改表达不改事实 |
-| [juejin-skills](https://github.com/liuleihang/skills/tree/main/skills/juejin-skills) | 掘金社区技能包：文章/沸点发布、热榜、图片自动上传图床，已上架 WorkBuddy 技能市场 |
+| [skills](https://github.com/liuleihang/skills)               | Agent Skills 合集仓库（monorepo）：humanize（中文文档去 AI 味）、juejin-skills（掘金社区技能包）等统一收纳，`npx skills add liuleihang/skills --skill <name>` 一键安装 |
 
 ## 技术栈
 
