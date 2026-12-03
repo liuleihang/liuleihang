@@ -4,7 +4,7 @@
 
 🌱 喜欢把想法做成看得见、用得上的东西。
 
-📦 开源作品：[juejin-skills](https://github.com/liuleihang/juejin-skills)
+📦 开源作品：[skills](https://github.com/liuleihang/skills)（Agent Skills 合集）
 
 ✉️ 邮箱：`474733548@qq.com`
 
@@ -16,7 +16,9 @@
 
 | 项目                                                         | 简介                                                                             |
 | ------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| [juejin-skills](https://github.com/liuleihang/juejin-skills) | 掘金社区 Agent 技能包：本地 Markdown 一键发布、图片自动上传图床；查看掘金热榜； |
+| [skills](https://github.com/liuleihang/skills)               | Agent Skills 合集仓库（monorepo）：所有技能统一收纳，`npx skills add liuleihang/skills --skill <name>` 一键安装 |
+| [humanize](https://github.com/liuleihang/skills/tree/main/skills/humanize) | 中文文档去 AI 味 Skill：四级特征清单、8 条豁免、对抗自审，只改表达不改事实 |
+| [juejin-skills](https://github.com/liuleihang/skills/tree/main/skills/juejin-skills) | 掘金社区技能包：文章/沸点发布、热榜、图片自动上传图床，已上架 WorkBuddy 技能市场 |
 
 ## 技术栈
 
@@ -39,4 +41,4 @@
 
 ---
 
-💡 如果你对前端、Vue 或 Agent 工具链感兴趣，欢迎逛逛我的仓库，也欢迎 Star 和提 Issue。
+💡 如果你对 Agent 工具链或前端工程感兴趣，欢迎逛逛我的仓库——技能包支持 `npx skills add liuleihang/skills` 直接安装。
